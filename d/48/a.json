@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-114.439706,52.677],"type":"Point"},"properties":{"cause":null,"crewAssigned":false,"customersOutInitially":5,"customersOutNow":5,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-29T12:46:59-06:00","outageEndTime":null,"outageModifiedTime":"2026-11-29T12:32:22.6730000-06:00","outageName":"","outagePoint":{"lat":52.67700006781679,"lng":-114.43970643021277},"outageRecID":"2026-11-29-0496","outageStartTime":"2026-11-29T09:46:59-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"},
-{"geometry":{"coordinates":[-114.423714,52.667085],"type":"Point"},"properties":{"cause":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-29T16:57:13-06:00","outageEndTime":null,"outageModifiedTime":"2026-11-29T13:59:18.2170000-06:00","outageName":"","outagePoint":{"lat":52.6670854252389,"lng":-114.42371442900586},"outageRecID":"2026-11-29-0497","outageStartTime":"2026-11-29T13:57:13-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
+
 ]}
