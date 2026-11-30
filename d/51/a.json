@@ -1,13 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.958758,45.370334],"type":"Point"},"properties":{"adresse":"2071 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.959054,45.370303],"type":"Point"},"properties":{"adresse":"2077 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.95955,45.370639],"type":"Point"},"properties":{"adresse":"2088 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.959588,45.3703],"type":"Point"},"properties":{"adresse":"2089 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.959812,45.370308],"type":"Point"},"properties":{"adresse":"2095 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.959812,45.370308],"type":"Point"},"properties":{"adresse":"2097 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.960027,45.37069],"type":"Point"},"properties":{"adresse":"2100 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.960073,45.370285],"type":"Point"},"properties":{"adresse":"2101 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.960073,45.370285],"type":"Point"},"properties":{"adresse":"2103 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.960386,45.370226],"type":"Point"},"properties":{"adresse":"2111 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.960605,45.370104],"type":"Point"},"properties":{"adresse":"2121 Rue de la Rivière-Magog Sherbrooke","cause_panne":0,"debut_panne":1796044636000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
+
 ]}
