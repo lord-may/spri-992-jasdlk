@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-79.054373,42.867178],"type":"Point"},"properties":{"cause":"123 Distributor - Maintenance","code":"123","crewAssigned":false,"customersOutInitially":27,"customersOutNow":27,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-30T11:40:00-05:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-11-30T10:40:32.003-05:00","outageName":"","outagePoint":{"lat":42.867178495902444,"lng":-79.05437296367401},"outageRecID":"2026-11-30-0152","outageStartTime":"2026-11-30T10:40:00-05:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
