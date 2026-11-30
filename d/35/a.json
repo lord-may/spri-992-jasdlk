@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-79.480437,44.064825],"type":"Point"},"properties":{"CAUSE":"Under Investigation","COMMENTS":"ETR is TBD","CREW":"Yes","CUSTOMERS":1160,"ETR":"4","GlobalID":"d638619b-07d4-4b3f-b27e-486968831207","INCIDENTID":null,"OBJECTID":2547,"PLANNED":"No","PLANNEDDATE":null,"STATUS":"Active"},"type":"Feature"},
 {"geometry":{"coordinates":[-79.809141,44.749069],"type":"Point"},"properties":{"CAUSE":"Critical infrastructure upgrades","COMMENTS":null,"CREW":"Yes","CUSTOMERS":null,"ETR":"3","GlobalID":"6ccead88-6db2-405b-a1d8-8ef48ed866c9","INCIDENTID":null,"OBJECTID":2544,"PLANNED":"Yes","PLANNEDDATE":1797166800000,"STATUS":"Active"},"type":"Feature"},
 {"geometry":{"coordinates":[-79.811201,44.749654],"type":"Point"},"properties":{"CAUSE":"Critical infrastructure upgrades","COMMENTS":null,"CREW":"Yes","CUSTOMERS":null,"ETR":"3","GlobalID":"3793ab30-b376-4649-b6b3-33b0c1563333","INCIDENTID":null,"OBJECTID":2543,"PLANNED":"Yes","PLANNEDDATE":1796533200000,"STATUS":"Active"},"type":"Feature"}
 ]}
