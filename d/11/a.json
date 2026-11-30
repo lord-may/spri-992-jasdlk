@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-52.750339,47.538602],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":167,"ID":113202715,"NLP_ALERT_REMARKS":null,"OBJECTID":66882,"POLYGONS_AFFECTED":"Amherst Heights (Anspach St),Amherst Heights (Colville Pl-Bartlett Pl)","TIME_OUTAGE":1796045460000,"TIME_RESTORED_EST":1796059800000,"X":323594.2566,"Y":5266629.0398},"type":"Feature"}
+{"geometry":{"coordinates":[-52.750339,47.538602],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":167,"ID":113202715,"NLP_ALERT_REMARKS":null,"OBJECTID":66884,"POLYGONS_AFFECTED":"Amherst Heights (Anspach St),Amherst Heights (Colville Pl-Bartlett Pl)","TIME_OUTAGE":1796045460000,"TIME_RESTORED_EST":1796059800000,"X":323594.2566,"Y":5266629.0398},"type":"Feature"}
 ]}
