@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-59.182898,47.609722],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":337,"ID":113202863,"NLP_ALERT_REMARKS":null,"OBJECTID":67044,"POLYGONS_AFFECTED":"Fox Roost-Margaree,Port aux Basques (Caribou Rd),Port aux Basques (Grand Bay East),Port aux Basques (Grand Bay West)","TIME_OUTAGE":1796150285000,"TIME_RESTORED_EST":1796158800000,"X":-159941.5453,"Y":5293059.9715},"type":"Feature"}
 ]}
