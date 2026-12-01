@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-52.935554,47.62832],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":820,"ID":113202798,"NLP_ALERT_REMARKS":null,"OBJECTID":66924,"POLYGONS_AFFECTED":"Bell Island (The Front Area),Bell Island (The Green Area)","TIME_OUTAGE":1796130256000,"TIME_RESTORED_EST":1796140800000,"X":309642.892,"Y":5276574.9075},"type":"Feature"}
+{"geometry":{"coordinates":[-52.935554,47.62832],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":820,"ID":113202798,"NLP_ALERT_REMARKS":null,"OBJECTID":66925,"POLYGONS_AFFECTED":"Bell Island (The Front Area),Bell Island (The Green Area)","TIME_OUTAGE":1796130256000,"TIME_RESTORED_EST":1796140800000,"X":309642.892,"Y":5276574.9075},"type":"Feature"}
 ]}
