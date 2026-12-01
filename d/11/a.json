@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-53.672733,48.383299],"type":"Point"},"properties":{"CAUSE":"Severe Weather Conditions\r\n","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":27,"ID":113202835,"NLP_ALERT_REMARKS":null,"OBJECTID":67042,"POLYGONS_AFFECTED":"Charleston - Sweet Bay","TIME_OUTAGE":1796136057000,"TIME_RESTORED_EST":1796151600000,"X":254974.7611,"Y":5360729.6219},"type":"Feature"}
+
 ]}
