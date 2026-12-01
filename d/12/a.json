@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-55.56798,51.3656],"type":"Point"},"properties":{"Area":"Addresses Affected: 2","Circuit":null,"CityID":0,"CityName":"","CommunityName":"Cooks Harbour,Ship Cove","CustomerAffected":0,"Header":"Northern - Cooks Harbour,Ship Cove","OutageLatitude":51.3656,"OutageLongitude":-55.56798,"OutageRegionId":0,"OutageReportInfo":"Under investigation","Outagedate":"01/12/26 12:30","OutagedateDB":"2026-12-01T12:30:00","Outageid":4624,"Region":"Northern","RestorationTime":"","Restorationdate":"","RestorationdateDB":null,"STATUS":null,"ServiceTypeID":1,"Title":"Under Investigation","Towns":"COOKS HARBOUR,SHIP COVE","ZipCode":"Under Investigation"},"type":"Feature"}
 ]}
