@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-53.225835,47.581467],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":343,"ID":113202781,"NLP_ALERT_REMARKS":null,"OBJECTID":66916,"POLYGONS_AFFECTED":"Bareneed - Port de Grave","TIME_OUTAGE":1796124051000,"TIME_RESTORED_EST":1796131800000,"X":287812.3967,"Y":5271388.8956},"type":"Feature"}
 ]}
