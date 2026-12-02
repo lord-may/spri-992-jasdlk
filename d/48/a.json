@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-114.4643,51.820024],"type":"Point"},"properties":{"cause":"PPO Construction","code":"100","crewAssigned":false,"customersOutInitially":39,"customersOutNow":39,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-02T13:00:00-06:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-02T10:03:49.403-06:00","outageName":"","outagePoint":{"lat":51.82002410942644,"lng":-114.46429973359997},"outageRecID":"2026-12-02-0012","outageStartTime":"2026-12-02T10:00:00-06:00","outageWorkStatus":"Planned Outage","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
