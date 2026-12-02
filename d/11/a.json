@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-58.196173,48.727329],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Onsite","CUSTOMER_COUNT":110,"ID":113202999,"NLP_ALERT_REMARKS":null,"OBJECTID":67237,"POLYGONS_AFFECTED":"Gallants - Spruce Brook","TIME_OUTAGE":1796195535000,"TIME_RESTORED_EST":1796225400000,"X":-77378.5351,"Y":5411805.2716},"type":"Feature"}
+{"geometry":{"coordinates":[-58.196173,48.727329],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Onsite","CUSTOMER_COUNT":110,"ID":113202999,"NLP_ALERT_REMARKS":null,"OBJECTID":67239,"POLYGONS_AFFECTED":"Gallants - Spruce Brook","TIME_OUTAGE":1796195535000,"TIME_RESTORED_EST":1796225400000,"X":-77378.5351,"Y":5411805.2716},"type":"Feature"}
 ]}
