@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-52.896376,48.090581],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":38,"ID":113202987,"NLP_ALERT_REMARKS":null,"OBJECTID":67200,"POLYGONS_AFFECTED":"Bay de Verde - Red Head Cove - Grates Cove","TIME_OUTAGE":1796192667000,"TIME_RESTORED_EST":1796205600000,"X":312518.2412,"Y":5327970.6106},"type":"Feature"}
 ]}
