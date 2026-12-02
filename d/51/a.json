@@ -1,7 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-72.098727,45.420458],"type":"Point"},"properties":{"adresse":"370 Rue du Mont-Girard Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796242397000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-72.098237,45.42097],"type":"Point"},"properties":{"adresse":"383 Rue du Mont-Girard Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796242397000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-72.098441,45.42054],"type":"Point"},"properties":{"adresse":"390 Rue du Mont-Girard Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796242397000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-72.098007,45.420535],"type":"Point"},"properties":{"adresse":"400 Rue du Mont-Girard Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796242397000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-72.097621,45.420513],"type":"Point"},"properties":{"adresse":"410 Rue du Mont-Girard Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796242397000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
+
 ]}
