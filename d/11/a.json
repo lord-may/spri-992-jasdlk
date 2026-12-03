@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-59.24968,47.854112],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":464,"ID":113203158,"NLP_ALERT_REMARKS":null,"OBJECTID":67276,"POLYGONS_AFFECTED":"Codroy - Millville,O'Regan's","TIME_OUTAGE":1796327580000,"TIME_RESTORED_EST":1796340600000,"X":-162758.8282,"Y":5320617.7933},"type":"Feature"}
 ]}
