@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-59.222849,47.788623],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":1833,"ID":113203128,"NLP_ALERT_REMARKS":null,"OBJECTID":67275,"POLYGONS_AFFECTED":"Codroy - Millville,Doyles,McDougalls,O'Regan's,Searston,South Branch,St Andrews","TIME_OUTAGE":1796325133000,"TIME_RESTORED_EST":1796337000000,"X":-161340.2623,"Y":5313178.6561},"type":"Feature"}
+
 ]}
