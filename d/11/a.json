@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-55.209105,49.41588],"type":"Point"},"properties":{"CAUSE":"Scheduled Maintenance","CREW_STATUS":null,"CUSTOMER_COUNT":230,"ID":113203091,"NLP_ALERT_REMARKS":null,"OBJECTID":67253,"POLYGONS_AFFECTED":"Cottrell's Cove - Fortune Harbour","TIME_OUTAGE":1796302076000,"TIME_RESTORED_EST":1796308200000,"X":144527.6131,"Y":5477677.5675},"type":"Feature"}
+{"geometry":{"coordinates":[-55.209105,49.41588],"type":"Point"},"properties":{"CAUSE":"Scheduled Maintenance","CREW_STATUS":null,"CUSTOMER_COUNT":230,"ID":113203091,"NLP_ALERT_REMARKS":null,"OBJECTID":67254,"POLYGONS_AFFECTED":"Cottrell's Cove - Fortune Harbour","TIME_OUTAGE":1796302076000,"TIME_RESTORED_EST":1796308200000,"X":144527.6131,"Y":5477677.5675},"type":"Feature"}
 ]}
