@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-114.832909,51.229637],"type":"Point"},"properties":{"CustomersAffected":2,"EstimatedRestore":"2026-12-03T09:00:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":51.22963672679537,"Longitude":-114.83290931508857},"Number":"20740425","OutageStart":"2026-12-03T06:12:01","Reason":"Tree On Line","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"}
+{"geometry":{"coordinates":[-114.832909,51.229637],"type":"Point"},"properties":{"CustomersAffected":2,"EstimatedRestore":"2026-12-03T13:00:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":51.22963672679537,"Longitude":-114.83290931508857},"Number":"20740425","OutageStart":"2026-12-03T06:12:01","Reason":"Tree On Line","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"}
 ]}
