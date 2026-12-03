@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-59.296331,47.729376],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":79,"ID":113203172,"NLP_ALERT_REMARKS":null,"OBJECTID":67284,"POLYGONS_AFFECTED":"McDougalls","TIME_OUTAGE":1796334223000,"TIME_RESTORED_EST":1796346000000,"X":-167380.1939,"Y":5307042.8841},"type":"Feature"}
+{"geometry":{"coordinates":[-59.296331,47.729376],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":79,"ID":113203172,"NLP_ALERT_REMARKS":null,"OBJECTID":67287,"POLYGONS_AFFECTED":"McDougalls","TIME_OUTAGE":1796334223000,"TIME_RESTORED_EST":1796346000000,"X":-167380.1939,"Y":5307042.8841},"type":"Feature"},
+{"geometry":{"coordinates":[-59.359911,47.862322],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":174,"ID":113203179,"NLP_ALERT_REMARKS":null,"OBJECTID":67288,"POLYGONS_AFFECTED":"Codroy - Millville","TIME_OUTAGE":1796336403000,"TIME_RESTORED_EST":1796347800000,"X":-170926.676,"Y":5322205.2592},"type":"Feature"}
 ]}
