@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-113.424918,51.366346],"type":"Point"},"properties":{"cause":"PPO, Other Utility","code":"140","crewAssigned":false,"customersOutInitially":26,"customersOutNow":26,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-03T13:00:00-06:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-03T11:18:47.43-06:00","outageName":"","outagePoint":{"lat":51.36634643600807,"lng":-113.42491781817421},"outageRecID":"2026-12-03-0028","outageStartTime":"2026-12-03T11:00:00-06:00","outageWorkStatus":"Planned Outage","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
