@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-76.49551,45.47838],[-76.48789,45.4809],[-76.50041,45.51038],[-76.51433,45.51331],[-76.52348,45.50494],[-76.52185,45.48452],[-76.49551,45.47838]]],"type":"Polygon"},{"coordinates":[-76.50743,45.49499],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Motor Vehicle Accident","ES-ES":"Accident de la route","fr-CA":"Accident de la route","orig":"HUMAN91_1"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"Crew Working in Area","fr-CA":"Travaux en cours dans la zone","orig":"W"},"cust_a":{"val":86},"etr":"2026-12-03T07:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":null,"title":"Area Outage"},"type":"Feature"}
+
 ]}
