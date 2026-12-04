@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-57.944682,48.955416],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":710,"ID":113203256,"NLP_ALERT_REMARKS":null,"OBJECTID":67307,"POLYGONS_AFFECTED":"Corner Brook (Downtown),Corner Brook (Mt. Bernard - Wellington),Corner Brook (Townsite),Corner Brook (West Valley - Raymond Heights)","TIME_OUTAGE":1796373216000,"TIME_RESTORED_EST":1796383800000,"X":-57236.3569999998,"Y":5435921.7574},"type":"Feature"}
 ]}
