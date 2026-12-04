@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[[[-82.889391,42.313863],[-82.889289,42.31339],[-82.889144,42.313357],[-82.888239,42.313532],[-82.88832,42.313939],[-82.888503,42.314027],[-82.889391,42.313863]]],"type":"Polygon"},"properties":{"averageLatitude":42.31367974907692,"averageLongitude":-82.88886941653845,"cause":"Foreign Interference","crewsDispatched":true,"deviceTypeId":0,"estimatedRestoration":"2026-12-04T10:30:00","estimatedStart":"2026-12-04T09:07:00","isManualOutage":false,"isProposed":false,"meters":[],"numImpactedMeters":13,"numOriginalImpactedMeters":13,"outageId":16444,"outageSourceDeviceID":"","planned":false},"type":"Feature"}
+
 ]}
