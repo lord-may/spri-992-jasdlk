@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-59.296331,47.729376],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"En Route","CUSTOMER_COUNT":79,"ID":113203172,"NLP_ALERT_REMARKS":null,"OBJECTID":67301,"POLYGONS_AFFECTED":"McDougalls","TIME_OUTAGE":1796334223000,"TIME_RESTORED_EST":1796349600000,"X":-167380.1939,"Y":5307042.8841},"type":"Feature"},
-{"geometry":{"coordinates":[-59.297163,47.741758],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":45,"ID":113203193,"NLP_ALERT_REMARKS":null,"OBJECTID":67302,"POLYGONS_AFFECTED":"McDougalls","TIME_OUTAGE":1796345643000,"TIME_RESTORED_EST":1796356800000,"X":-167330.1883,"Y":5308423.7259},"type":"Feature"}
+
 ]}
