@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-111.894934,50.564],"type":"Point"},"properties":{"CustomersAffected":44,"EstimatedRestore":"2026-12-04T22:00:00","IsPlanned":1,"MarkerCoordinate":{"Latitude":50.56400009001254,"Longitude":-111.89493441378497},"Number":"20740532","OutageStart":"2026-12-04T17:05:52","Reason":"PLT Notified - Construction","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"},
 {"geometry":{"coordinates":[-113.41932,51.225803],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":"2026-12-05T00:30:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":51.22580333501774,"Longitude":-113.41931989376609},"Number":"20740546","OutageStart":"2026-12-04T21:36:38","Reason":"Unknown","Schedule":[],"Status":"Under Investigation"},"type":"Feature"}
 ]}
