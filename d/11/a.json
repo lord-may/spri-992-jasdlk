@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-54.031369,48.673012],"type":"Point"},"properties":{"CAUSE":"Other Enviromental Issue","CREW_STATUS":null,"CUSTOMER_COUNT":52,"ID":113203285,"NLP_ALERT_REMARKS":null,"OBJECTID":67347,"POLYGONS_AFFECTED":"Glovertown (Station Rd)","REGIONNAME":"Gander","TIME_OUTAGE":1796391706000,"TIME_RESTORED_EST":1796400000000,"X":228847.8493,"Y":5393237.4036},"type":"Feature"}
+{"geometry":{"coordinates":[-54.031369,48.673012],"type":"Point"},"properties":{"CAUSE":"Other Enviromental Issue","CREW_STATUS":null,"CUSTOMER_COUNT":52,"ID":113203285,"NLP_ALERT_REMARKS":null,"OBJECTID":67349,"POLYGONS_AFFECTED":"Glovertown (Station Rd)","REGIONNAME":"Gander","TIME_OUTAGE":1796391706000,"TIME_RESTORED_EST":1796400000000,"X":228847.8493,"Y":5393237.4036},"type":"Feature"}
 ]}
