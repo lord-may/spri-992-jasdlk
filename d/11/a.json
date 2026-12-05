@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-52.723041,47.614905],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":155,"ID":113203328,"NLP_ALERT_REMARKS":null,"OBJECTID":67391,"POLYGONS_AFFECTED":"Ann-Jeannette Park","REGIONNAME":"St. Johns","TIME_OUTAGE":1796454062000,"TIME_RESTORED_EST":1796463000000,"X":325619.0193,"Y":5275118.7586},"type":"Feature"}
 ]}
