@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-54.630951,48.966895],"type":"Point"},"properties":{"CAUSE":"Scheduled Maintenance","CREW_STATUS":null,"CUSTOMER_COUNT":83,"ID":113203360,"NLP_ALERT_REMARKS":null,"OBJECTID":67445,"POLYGONS_AFFECTED":"Gander (Magee - Memorial - McCurdy),Gander (TCH West - Ogilvie - Magee)","REGIONNAME":"Gander","TIME_OUTAGE":1796561537000,"TIME_RESTORED_EST":1796583600000,"X":185395.0821,"Y":5426684.4475},"type":"Feature"}
+{"geometry":{"coordinates":[-54.630951,48.966895],"type":"Point"},"properties":{"CAUSE":"Scheduled Maintenance","CREW_STATUS":null,"CUSTOMER_COUNT":83,"ID":113203360,"NLP_ALERT_REMARKS":null,"OBJECTID":67447,"POLYGONS_AFFECTED":"Gander (Magee - Memorial - McCurdy),Gander (TCH West - Ogilvie - Magee)","REGIONNAME":"Gander","TIME_OUTAGE":1796561537000,"TIME_RESTORED_EST":1796583600000,"X":185395.0821,"Y":5426684.4475},"type":"Feature"}
 ]}
