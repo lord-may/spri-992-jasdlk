@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-112.782066,53.22151],"type":"Point"},"properties":{"CustomersAffected":4,"EstimatedRestore":"2026-12-07T03:30:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":53.22150999188117,"Longitude":-112.78206632941001},"Number":"20740624","OutageStart":"2026-12-06T21:54:20","Reason":"Motor Vehicle Collision","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"},
 {"geometry":{"coordinates":[-113.396811,53.345935],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":"2026-12-07T03:00:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":53.34593456258882,"Longitude":-113.39681051727358},"Number":"20740626","OutageStart":"2026-12-07T00:09:58","Reason":"Unknown","Schedule":[],"Status":"Under Investigation"},"type":"Feature"}
 ]}
