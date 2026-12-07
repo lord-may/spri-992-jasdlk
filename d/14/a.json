@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-79.24508,43.70322],[-79.24326,43.70407],[-79.23545,43.71053],[-79.2316,43.71413],[-79.23157,43.71418],[-79.2299,43.71756],[-79.23274,43.72519],[-79.27496,43.71407],[-79.27973,43.71134],[-79.27583,43.70799],[-79.24508,43.70322]]],"type":"Polygon"},{"coordinates":[-79.25136,43.71321],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Reported","orig":"Reported"},"cust_a":{"val":3898},"etr":"ETR-NULL","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2027-03-10T15:22Z","title":"Area Outage"},"type":"Feature"}
 ]}
