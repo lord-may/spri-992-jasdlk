@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-53.233887,47.462736],"type":"Point"},"properties":{"CAUSE":"Trees on Power Lines","CREW_STATUS":null,"CUSTOMER_COUNT":29,"ID":113203395,"NLP_ALERT_REMARKS":null,"OBJECTID":67461,"POLYGONS_AFFECTED":"Colliers","REGIONNAME":"Avalon","TIME_OUTAGE":1796650916000,"TIME_RESTORED_EST":1796664600000,"X":287167.047,"Y":5258191.3545},"type":"Feature"}
+{"geometry":{"coordinates":[-53.233887,47.462736],"type":"Point"},"properties":{"CAUSE":"Trees on Power Lines","CREW_STATUS":null,"CUSTOMER_COUNT":29,"ID":113203395,"NLP_ALERT_REMARKS":null,"OBJECTID":67463,"POLYGONS_AFFECTED":"Colliers","REGIONNAME":"Avalon","TIME_OUTAGE":1796650916000,"TIME_RESTORED_EST":1796664600000,"X":287167.047,"Y":5258191.3545},"type":"Feature"}
 ]}
