@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-79.927103,43.628358],"type":"Point"},"properties":{"area":{"code":"0","coordinates":[],"id":"","locations":"","map":"","name":"General","region":{"id":"","name":""}},"coordinates":null,"created_at":"2026-12-07T17:14:15.000000Z","id":1268,"location":{"latitude":43.628357713235836,"longitude":-79.92710253422136,"severity":162.57449142032925},"memory_usage":1201816,"message":"Power restored in General Area (1268).  (16:46:11)","status":{"id":3,"name":"Restored"}},"type":"Feature"},
-{"geometry":{"coordinates":[-80.045162,43.646411],"type":"Point"},"properties":{"area":{"code":"0","coordinates":[],"id":"","locations":"","map":"","name":"General","region":{"id":"","name":""}},"coordinates":null,"created_at":"2026-12-07T18:35:31.000000Z","id":1269,"location":{"latitude":43.646411332377,"longitude":-80.045161683887,"severity":3330.125593062},"memory_usage":1196248,"message":"Power restored in General Area (1269).  (16:10:32)","status":{"id":3,"name":"Restored"}},"type":"Feature"}
+
 ]}
