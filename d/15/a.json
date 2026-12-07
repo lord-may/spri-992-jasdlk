@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-75.62678,45.42368],"type":"Point"},"properties":{"cause":{"EN-US":"Pending Classification","fr-CA":"En attente de classification"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Under investigation/Pending assignment","fr-CA":"Évaluation en cours/En attente d'affectation","orig":"Pending"},"cust_a":{"val":40},"etr":"2026-12-07T10:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-07T04:03:30Z","title":"Area Outage"},"type":"Feature"}
 ]}
