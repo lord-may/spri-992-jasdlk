@@ -1,3 +1,10 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.854131,45.410256],"type":"Point"},"properties":{"adresse":"1562 Rue Ducharme Sherbrooke","cause_panne":0,"debut_panne":1796611154000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.853586,45.410356],"type":"Point"},"properties":{"adresse":"1565 Rue Ducharme Sherbrooke","cause_panne":0,"debut_panne":1796611154000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.853696,45.409984],"type":"Point"},"properties":{"adresse":"1566 Rue Ducharme Sherbrooke","cause_panne":0,"debut_panne":1796611154000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.853269,45.410019],"type":"Point"},"properties":{"adresse":"1570 Rue Ducharme Sherbrooke","cause_panne":0,"debut_panne":1796611154000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.853016,45.410034],"type":"Point"},"properties":{"adresse":"1576 Rue Ducharme Sherbrooke","cause_panne":0,"debut_panne":1796611154000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.853191,45.410353],"type":"Point"},"properties":{"adresse":"1577 Rue Ducharme Sherbrooke","cause_panne":0,"debut_panne":1796611154000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.852757,45.41003],"type":"Point"},"properties":{"adresse":"1584 Rue Ducharme Sherbrooke","cause_panne":0,"debut_panne":1796611154000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.852584,45.410439],"type":"Point"},"properties":{"adresse":"1591 Rue Ducharme Sherbrooke","cause_panne":0,"debut_panne":1796611154000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
 ]}
