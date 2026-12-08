@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-58.097824,49.038556],"type":"Point"},"properties":{"CAUSE":"Equipment Problems","CREW_STATUS":"Onsite","CUSTOMER_COUNT":381,"ID":113203423,"NLP_ALERT_REMARKS":null,"OBJECTID":67509,"POLYGONS_AFFECTED":"Cox's Cove,Mclver's","REGIONNAME":"Corner Brook","TIME_OUTAGE":1796718481000,"TIME_RESTORED_EST":1796747400000,"X":-67822.8579000002,"Y":5445904.3639},"type":"Feature"}
+{"geometry":{"coordinates":[-58.097824,49.038556],"type":"Point"},"properties":{"CAUSE":"Equipment Problems","CREW_STATUS":"Onsite","CUSTOMER_COUNT":381,"ID":113203423,"NLP_ALERT_REMARKS":null,"OBJECTID":67510,"POLYGONS_AFFECTED":"Cox's Cove,Mclver's","REGIONNAME":"Corner Brook","TIME_OUTAGE":1796718481000,"TIME_RESTORED_EST":1796747400000,"X":-67822.8579000002,"Y":5445904.3639},"type":"Feature"}
 ]}
