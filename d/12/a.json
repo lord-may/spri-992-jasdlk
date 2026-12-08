@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-58.126667,49.471056],"type":"Point"},"properties":{"Area":"Addresses Affected: 2","Circuit":null,"CityID":0,"CityName":"","CommunityName":"Trout River","CustomerAffected":0,"Header":"Northern - Trout River","OutageLatitude":49.47105556,"OutageLongitude":-58.12666667,"OutageRegionId":0,"OutageReportInfo":"under investigation.","Outagedate":"08/12/26 04:15","OutagedateDB":"2026-12-08T04:15:00","Outageid":4634,"Region":"Northern","RestorationTime":"","Restorationdate":"","RestorationdateDB":null,"STATUS":null,"ServiceTypeID":1,"Title":"Under Investigation","Towns":"TROUT RIVER","ZipCode":"Under Investigation"},"type":"Feature"}
 ]}
