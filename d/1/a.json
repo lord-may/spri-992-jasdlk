@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-113.308038,49.428465],"type":"Point"},"properties":{"CustomersAffected":51,"EstimatedRestore":"2026-12-09T07:00:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":49.428465139084686,"Longitude":-113.30803769686263},"Number":"20740759","OutageStart":"2026-12-09T00:28:10","Reason":"Emergency Repairs","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"},
-{"geometry":{"coordinates":[-113.318468,53.566567],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":"2026-12-09T06:30:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":53.566566706921634,"Longitude":-113.31846822450035},"Number":"20740763","OutageStart":"2026-12-09T03:51:29","Reason":"Unknown","Schedule":[],"Status":"Under Investigation"},"type":"Feature"}
+
 ]}
