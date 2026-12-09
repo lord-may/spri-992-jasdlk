@@ -1,3 +1,17 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-72.006671,45.39838],"type":"Point"},"properties":{"adresse":"1000 Rue des Fauvettes Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.004743,45.398437],"type":"Point"},"properties":{"adresse":"145 Rue des Rossignols Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.006695,45.398684],"type":"Point"},"properties":{"adresse":"152 Rue des Mésanges Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.004738,45.398743],"type":"Point"},"properties":{"adresse":"157 Rue des Rossignols Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.005042,45.398411],"type":"Point"},"properties":{"adresse":"960 Rue des Fauvettes Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.005144,45.398758],"type":"Point"},"properties":{"adresse":"961 Rue du Harfang-des-Neiges Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.005278,45.398408],"type":"Point"},"properties":{"adresse":"966 Rue des Fauvettes Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.005517,45.398414],"type":"Point"},"properties":{"adresse":"972 Rue des Fauvettes Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.005496,45.398764],"type":"Point"},"properties":{"adresse":"973 Rue du Harfang-des-Neiges Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.005745,45.398396],"type":"Point"},"properties":{"adresse":"978 Rue des Fauvettes Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.005733,45.398765],"type":"Point"},"properties":{"adresse":"979 Rue du Harfang-des-Neiges Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.005958,45.398392],"type":"Point"},"properties":{"adresse":"984 Rue des Fauvettes Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.006062,45.398761],"type":"Point"},"properties":{"adresse":"985 Rue du Harfang-des-Neiges Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.006361,45.39839],"type":"Point"},"properties":{"adresse":"990 Rue des Fauvettes Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-72.006347,45.398752],"type":"Point"},"properties":{"adresse":"991 Rue du Harfang-des-Neiges Sherbrooke","cause_panne":0,"debut_panne":1796857874000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
 ]}
