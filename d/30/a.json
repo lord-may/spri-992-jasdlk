@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[[[-81.386326,44.485355],[-81.384904,44.479098],[-81.380897,44.477369],[-81.379597,44.476817],[-81.374164,44.48033],[-81.360435,44.490098],[-81.352885,44.496337],[-81.352499,44.496861],[-81.351998,44.497579],[-81.351699,44.498173],[-81.350968,44.50314],[-81.373431,44.500239],[-81.375262,44.499166],[-81.376184,44.49841],[-81.385845,44.489055],[-81.386326,44.485355]]],"type":"Polygon"},"properties":{"averageLatitude":44.49204033593061,"averageLongitude":-81.37188939980639,"cause":"Planned Outage","crewsDispatched":true,"deviceTypeId":0,"estimatedRestoration":"2026-12-09T11:45:00","estimatedStart":"2026-12-09T11:42:00","isManualOutage":false,"isProposed":false,"meters":[],"numImpactedMeters":1513,"numOriginalImpactedMeters":1513,"outageId":16488,"outageSourceDeviceID":"","planned":true},"type":"Feature"}
 ]}
