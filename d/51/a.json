@@ -1,3 +1,15 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-72.133537,45.420913],"type":"Point"},"properties":{"adresse":"1155 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.133961,45.421293],"type":"Point"},"properties":{"adresse":"1160 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.13095,45.421577],"type":"Point"},"properties":{"adresse":"1170 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.133308,45.421299],"type":"Point"},"properties":{"adresse":"1180 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.133111,45.420916],"type":"Point"},"properties":{"adresse":"1185 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.133059,45.421305],"type":"Point"},"properties":{"adresse":"1190 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.132749,45.420975],"type":"Point"},"properties":{"adresse":"1195 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.135283,45.422323],"type":"Point"},"properties":{"adresse":"160 Rue Felteau Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.132856,45.421337],"type":"Point"},"properties":{"adresse":"2000 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.133043,45.420591],"type":"Point"},"properties":{"adresse":"2001 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.131124,45.420621],"type":"Point"},"properties":{"adresse":"2005 Chemin Marois Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.13362,45.421765],"type":"Point"},"properties":{"adresse":"220 Rue Felteau Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-72.133521,45.421918],"type":"Point"},"properties":{"adresse":"230 Rue Felteau Saint-Denis-de-Brompton","cause_panne":0,"debut_panne":1796836935000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
 ]}
