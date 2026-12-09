@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.779543,47.993275],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":7,"customersOutNow":7,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T10:52:25.64-05:00","outageName":"T9220B 007","outagePoint":{"lat":47.993274910842246,"lng":-84.77954259946961},"outageRecID":"2026-12-09-0028","outageStartTime":"2026-12-09T09:00:00-05:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
