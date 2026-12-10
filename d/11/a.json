@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-53.379051,48.400574],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":1126,"ID":113203526,"NLP_ALERT_REMARKS":null,"OBJECTID":67592,"POLYGONS_AFFECTED":"Champney's - English Harbour,Goose Cove - Bonaventure,Port Rexton,Trinity - Lockston Park","REGIONNAME":"Clarenville","TIME_OUTAGE":1796928095000,"TIME_RESTORED_EST":1796936400000,"X":276735.2857,"Y":5362501.1036},"type":"Feature"}
+{"geometry":{"coordinates":[-53.641019,48.389057],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":1145,"ID":113203528,"NLP_ALERT_REMARKS":null,"OBJECTID":67593,"POLYGONS_AFFECTED":"Charleston - Sweet Bay,Plate Cove- Hodderville,Southern Bay - Summerville - Princeton Pond,Summerville - Tickle Cove","REGIONNAME":"Clarenville","TIME_OUTAGE":1796928726000,"TIME_RESTORED_EST":1796938200000,"X":257328.9547,"Y":5361349.7007},"type":"Feature"}
 ]}
