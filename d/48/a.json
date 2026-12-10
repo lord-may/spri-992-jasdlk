@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-114.142925,49.937328],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-10T20:40:16-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-10T17:40:23.36-06:00","outageName":"","outagePoint":{"lat":49.9373275600938,"lng":-114.14292451515027},"outageRecID":"2026-12-10-0131","outageStartTime":"2026-12-10T17:40:16-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
