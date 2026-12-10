@@ -7,7 +7,7 @@
 {"geometry":{"coordinates":[-71.946559,45.389484],"type":"Point"},"properties":{"adresse":"2991 Rue Jeanne-d'Arc Sherbrooke","cause_panne":0,"debut_panne":1796917395000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
 {"geometry":{"coordinates":[-71.946812,45.389421],"type":"Point"},"properties":{"adresse":"2999 Rue Jeanne-d'Arc Sherbrooke","cause_panne":0,"debut_panne":1796917395000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
 {"geometry":{"coordinates":[-71.946985,45.389723],"type":"Point"},"properties":{"adresse":"3000 Rue Gervais Sherbrooke","cause_panne":0,"debut_panne":1796917395000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.897109,45.375585],"type":"Point"},"properties":{"adresse":"785 Rue Thibault Sherbrooke","cause_panne":0,"debut_panne":1796926634000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.897109,45.375585],"type":"Point"},"properties":{"adresse":"785 Rue Thibault Sherbrooke","cause_panne":0,"debut_panne":1796926634000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.897863,45.375376],"type":"Point"},"properties":{"adresse":"815 Rue Thibault Sherbrooke","cause_panne":0,"debut_panne":1796926634000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
+{"geometry":{"coordinates":[-71.897109,45.375585],"type":"Point"},"properties":{"adresse":"785 Rue Thibault Sherbrooke","cause_panne":1,"debut_panne":1796926634000,"retablissement_panne":1796932800000,"statut_panne":2},"type":"Feature"},
+{"geometry":{"coordinates":[-71.897109,45.375585],"type":"Point"},"properties":{"adresse":"785 Rue Thibault Sherbrooke","cause_panne":1,"debut_panne":1796926634000,"retablissement_panne":1796932800000,"statut_panne":2},"type":"Feature"},
+{"geometry":{"coordinates":[-71.897863,45.375376],"type":"Point"},"properties":{"adresse":"815 Rue Thibault Sherbrooke","cause_panne":1,"debut_panne":1796926634000,"retablissement_panne":1796932800000,"statut_panne":2},"type":"Feature"}
 ]}
