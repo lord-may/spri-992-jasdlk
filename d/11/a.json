@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-53.189282,47.454257],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":41,"ID":113203517,"NLP_ALERT_REMARKS":null,"OBJECTID":67580,"POLYGONS_AFFECTED":"Conception Harbour - Avondale","REGIONNAME":"Avalon","TIME_OUTAGE":1796913958000,"TIME_RESTORED_EST":1796922000000,"X":290527.4308,"Y":5257239.6028},"type":"Feature"}
+{"geometry":{"coordinates":[-53.189282,47.454257],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":41,"ID":113203517,"NLP_ALERT_REMARKS":null,"OBJECTID":67582,"POLYGONS_AFFECTED":"Conception Harbour - Avondale","REGIONNAME":"Avalon","TIME_OUTAGE":1796913958000,"TIME_RESTORED_EST":1796927400000,"X":290527.4308,"Y":5257239.6028},"type":"Feature"}
 ]}
