@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-75.4969,44.74253],"type":"Point"},"properties":{"cause":{"EN-US":"Pending Classification","fr-CA":"En voie de classification"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"Under Investigation","fr-CA":"Évaluation en cours","orig":"G"},"cust_a":{"mask":20,"val":19},"etr":"ETR-EXP","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":null,"title":"Area Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-82.71818,42.05131],"type":"Point"},"properties":{"cause":{"EN-US":"Pending Classification","fr-CA":"En voie de classification"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"Crew Working in Area","fr-CA":"Travaux en cours dans la zone","orig":"W"},"cust_a":{"mask":20,"val":19},"etr":"2026-12-10T06:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":null,"title":"Area Outage"},"type":"Feature"}
+
 ]}
