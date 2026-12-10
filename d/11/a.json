@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-53.189282,47.454257],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":41,"ID":113203510,"NLP_ALERT_REMARKS":null,"OBJECTID":67553,"POLYGONS_AFFECTED":"Conception Harbour - Avondale","REGIONNAME":"Avalon","TIME_OUTAGE":1796905792000,"TIME_RESTORED_EST":1796913000000,"X":290527.4308,"Y":5257239.6028},"type":"Feature"}
 ]}
