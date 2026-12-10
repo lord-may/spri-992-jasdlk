@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-53.641019,48.389057],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":1145,"ID":113203528,"NLP_ALERT_REMARKS":null,"OBJECTID":67593,"POLYGONS_AFFECTED":"Charleston - Sweet Bay,Plate Cove- Hodderville,Southern Bay - Summerville - Princeton Pond,Summerville - Tickle Cove","REGIONNAME":"Clarenville","TIME_OUTAGE":1796928726000,"TIME_RESTORED_EST":1796938200000,"X":257328.9547,"Y":5361349.7007},"type":"Feature"}
+
 ]}
