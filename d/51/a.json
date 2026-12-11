@@ -1,6 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.918751,45.411285],"type":"Point"},"properties":{"adresse":"843 Boulevard Jacques-Cartier Nord Sherbrooke","cause_panne":0,"debut_panne":1797018796000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.918761,45.411342],"type":"Point"},"properties":{"adresse":"847 Boulevard Jacques-Cartier Nord Sherbrooke","cause_panne":0,"debut_panne":1797018796000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.918755,45.411465],"type":"Point"},"properties":{"adresse":"855 Boulevard Jacques-Cartier Nord Sherbrooke","cause_panne":0,"debut_panne":1797018796000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.918751,45.41152],"type":"Point"},"properties":{"adresse":"859 Boulevard Jacques-Cartier Nord Sherbrooke","cause_panne":0,"debut_panne":1797018796000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
+
 ]}
