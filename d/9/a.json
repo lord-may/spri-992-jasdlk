@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-63.45,45.42],"type":"Point"},"properties":{"cause":"Cause Being Investigated","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-10T23:30:00-0400","start":"2026-12-10T08:03:00-0400","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-63.49,44.66],"type":"Point"},"properties":{"cause":"Cause Being Investigated","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"","start":"2026-12-10T13:59:50-0400","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-63.13,45.43],"type":"Point"},"properties":{"cause":"Cause Being Investigated","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-11T00:45:00-0400","start":"2026-12-10T17:31:39-0400","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-63.48863,44.67849],"type":"Point"},"properties":{"cause":"Cause Being Investigated","cluster":false,"cust_a":{"val":9},"etr":"2026-12-11T01:00:00-0400","start":"2026-12-10T20:18:55-0400","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-61.07223,46.49893],"type":"Point"},"properties":{"cause":"Cause Being Investigated","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-11T04:00:00-0400","start":"2026-12-10T20:47:00-0400","title":"Outage Information"},"type":"Feature"}
+{"geometry":{"coordinates":[-63.13,45.43],"type":"Point"},"properties":{"cause":"Cause Being Investigated","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-11T00:45:00-0400","start":"2026-12-10T17:31:39-0400","title":"Outage Information"},"type":"Feature"}
 ]}
