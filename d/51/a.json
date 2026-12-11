@@ -1,13 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.934649,45.395617],"type":"Point"},"properties":{"adresse":"221 Rue des Quatre-Pins Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.934605,45.395831],"type":"Point"},"properties":{"adresse":"2550 Rue Hertel Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.934809,45.395794],"type":"Point"},"properties":{"adresse":"2560 Rue Hertel Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.934821,45.395695],"type":"Point"},"properties":{"adresse":"2562 Rue Hertel Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.934794,45.395596],"type":"Point"},"properties":{"adresse":"2564 Rue Hertel Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.934797,45.395494],"type":"Point"},"properties":{"adresse":"2566 Rue Hertel Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.935108,45.395732],"type":"Point"},"properties":{"adresse":"2570 Rue Hertel Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.935118,45.395613],"type":"Point"},"properties":{"adresse":"2572 Rue Hertel Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.935114,45.395512],"type":"Point"},"properties":{"adresse":"2574 Rue Hertel Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.935077,45.395276],"type":"Point"},"properties":{"adresse":"2575 Rue Raimbault Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.935104,45.395401],"type":"Point"},"properties":{"adresse":"2576 Rue Hertel Sherbrooke","cause_panne":0,"debut_panne":1797007274000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
+
 ]}
