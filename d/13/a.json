@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-82.14558,43.09087],[-82.13724,43.09318],[-82.13665,43.09402],[-82.13772,43.09402],[-82.14791,43.09231],[-82.149,43.09137],[-82.14705,43.09088],[-82.14558,43.09087]]],"type":"Polygon"},{"coordinates":[-82.14317,43.09238],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Third Party Equipment","ES-ES":"En cours d'investigation","fr-CA":"Équipement d'un autre parti","orig":"HUMAN92_1"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"Crew Working in Area","fr-CA":"Travaux en cours dans la zone","orig":"W"},"cust_a":{"val":104},"etr":"2026-12-11T04:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":null,"title":"Area Outage"},"type":"Feature"}
+
 ]}
