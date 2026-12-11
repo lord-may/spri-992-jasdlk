@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-53.189693,47.453947],"type":"Point"},"properties":{"CAUSE":"Scheduled Maintenance","CREW_STATUS":null,"CUSTOMER_COUNT":58,"ID":113203550,"NLP_ALERT_REMARKS":null,"OBJECTID":67664,"POLYGONS_AFFECTED":"Conception Harbour - Avondale","REGIONNAME":"Avalon","TIME_OUTAGE":1796990280000,"TIME_RESTORED_EST":1797017400000,"X":290496.3799,"Y":5257205.2274},"type":"Feature"}
+{"geometry":{"coordinates":[-53.900918,47.270401],"type":"Point"},"properties":{"CAUSE":"Severe Weather Conditions\r\n","CREW_STATUS":"Onsite","CUSTOMER_COUNT":71,"ID":113203574,"NLP_ALERT_REMARKS":null,"OBJECTID":67666,"POLYGONS_AFFECTED":"Dunville (Fox Harbour Rd) - Ferndale","REGIONNAME":"Avalon","TIME_OUTAGE":1797016513000,"TIME_RESTORED_EST":1797026400000,"X":236632.842,"Y":5237177.2996},"type":"Feature"}
 ]}
