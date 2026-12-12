@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-54.485414,49.28515],"type":"Point"},"properties":{"CAUSE":"Severe Weather Conditions\r\n","CREW_STATUS":null,"CUSTOMER_COUNT":652,"ID":113203623,"NLP_ALERT_REMARKS":null,"OBJECTID":67752,"POLYGONS_AFFECTED":"Gander Bay North (Clarkes Head - Rogers Cove),Gander Bay South - Main Point","REGIONNAME":"Gander","TIME_OUTAGE":1797047921000,"TIME_RESTORED_EST":1797058800000,"X":196743.6536,"Y":5461854.3559},"type":"Feature"}
 ]}
