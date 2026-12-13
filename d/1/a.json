@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-113.941062,53.628721],"type":"Point"},"properties":{"CustomersAffected":162,"EstimatedRestore":null,"IsPlanned":0,"MarkerCoordinate":{"Latitude":53.62872132351957,"Longitude":-113.94106166319642},"Number":"20741111","OutageStart":"2026-12-13T07:16:02","Reason":"Unknown","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"},
+{"geometry":{"coordinates":[-113.941062,53.628721],"type":"Point"},"properties":{"CustomersAffected":162,"EstimatedRestore":"2026-12-13T10:00:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":53.62872132351957,"Longitude":-113.94106166319642},"Number":"20741111","OutageStart":"2026-12-13T07:16:02","Reason":"Motor Vehicle Collision","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"},
 {"geometry":{"coordinates":[-113.959651,53.634592],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":null,"IsPlanned":0,"MarkerCoordinate":{"Latitude":53.634592287894236,"Longitude":-113.9596510000378},"Number":"20741112","OutageStart":"2026-12-13T07:52:04","Reason":"Unknown","Schedule":[],"Status":"Under Investigation"},"type":"Feature"}
 ]}
