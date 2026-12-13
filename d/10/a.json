@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[[-62.647743,46.1709],[-62.647188,46.171017],[-62.647313,46.171318],[-62.647424,46.171561],[-62.647586,46.171964],[-62.647776,46.172351],[-62.647217,46.172338]],"type":"LineString"},"properties":{"Lines_Out":"VC02376","Shape__Length":243.10213790733854,"Type":1,"calc_job_est_completion_date":1797142465000,"calc_job_est_completion_text":"Dec 13, 2026 6:14 AM","customers_out":1,"job_est_completion_date":1797142465000,"outage_id":172349,"outage_type":"JOB","probable_cause":"032404 ","public_crew_status_desc":"Crew assigned.","public_job_cause_desc":"Pending."},"type":"Feature"}
+
 ]}
