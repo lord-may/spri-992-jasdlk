@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-112.75187,53.571122],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":"2026-12-13T06:30:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":53.57112246400348,"Longitude":-112.75186956805801},"Number":"20741109","OutageStart":"2026-12-13T03:56:14","Reason":"Tree On Line","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"}
+
 ]}
