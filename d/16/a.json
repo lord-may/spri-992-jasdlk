@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-79.780089,43.721837],"type":"Point"},"properties":{"CURCUST":45,"CaseIDOnMap":19736,"EstRestoreTime":null,"INITCUST":45,"OBJECTID":1,"OutageCausePublic":"Under Investigation","OutageTime":1797237681723,"PUBLICMSG":"","ShowOnMap":1},"type":"Feature"},
-{"geometry":{"coordinates":[-79.570954,43.564506],"type":"Point"},"properties":{"CURCUST":1,"CaseIDOnMap":9163903,"EstRestoreTime":1797233400000,"INITCUST":1,"OBJECTID":2,"OutageCausePublic":"Issue under investigation","OutageTime":1797218160000,"PUBLICMSG":"None","ShowOnMap":1},"type":"Feature"},
-{"geometry":{"coordinates":[-79.7568,43.234463],"type":"Point"},"properties":{"CURCUST":305,"CaseIDOnMap":9163907,"EstRestoreTime":1797242400000,"INITCUST":305,"OBJECTID":3,"OutageCausePublic":"Equipment failure","OutageTime":1797226945000,"PUBLICMSG":"None","ShowOnMap":1},"type":"Feature"}
+{"geometry":{"coordinates":[-79.780089,43.721837],"type":"Point"},"properties":{"CURCUST":45,"CaseIDOnMap":19736,"EstRestoreTime":null,"INITCUST":45,"OBJECTID":1,"OutageCausePublic":"Vehicle collision with equipment","OutageTime":1797231741000,"PUBLICMSG":"","ShowOnMap":1},"type":"Feature"},
+{"geometry":{"coordinates":[-79.7568,43.234463],"type":"Point"},"properties":{"CURCUST":305,"CaseIDOnMap":9163907,"EstRestoreTime":1797242400000,"INITCUST":305,"OBJECTID":2,"OutageCausePublic":"Equipment failure","OutageTime":1797226945000,"PUBLICMSG":"None","ShowOnMap":1},"type":"Feature"}
 ]}
