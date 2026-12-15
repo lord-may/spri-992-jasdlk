@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-54.882611,48.996496],"type":"Point"},"properties":{"CAUSE":"Equipment Problems","CREW_STATUS":"Onsite","CUSTOMER_COUNT":85,"ID":113204271,"NLP_ALERT_REMARKS":null,"OBJECTID":68713,"POLYGONS_AFFECTED":"Appleton,Glenwood","REGIONNAME":"Gander","TIME_OUTAGE":1797361201000,"TIME_RESTORED_EST":1797370200000,"X":167053.1509,"Y":5430402.0594},"type":"Feature"}
+{"geometry":{"coordinates":[-54.882611,48.996496],"type":"Point"},"properties":{"CAUSE":"Equipment Problems","CREW_STATUS":"Onsite","CUSTOMER_COUNT":85,"ID":113204271,"NLP_ALERT_REMARKS":null,"OBJECTID":68714,"POLYGONS_AFFECTED":"Appleton,Glenwood","REGIONNAME":"Gander","TIME_OUTAGE":1797361201000,"TIME_RESTORED_EST":1797370200000,"X":167053.1509,"Y":5430402.0594},"type":"Feature"}
 ]}
