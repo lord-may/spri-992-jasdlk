@@ -1,6 +1,9 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.902318,45.390888],"type":"Point"},"properties":{"adresse":"1010 Rue Fairmount Sherbrooke","cause_panne":0,"debut_panne":1797344776000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.9012,45.390626],"type":"Point"},"properties":{"adresse":"1020 Rue de Kingston Sherbrooke","cause_panne":0,"debut_panne":1797344776000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.9012,45.390626],"type":"Point"},"properties":{"adresse":"1020 Rue de Kingston Sherbrooke","cause_panne":0,"debut_panne":1797344776000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.897371,45.39437],"type":"Point"},"properties":{"adresse":"775 Rue Galt Ouest Sherbrooke","cause_panne":0,"debut_panne":1797344776000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
+{"geometry":{"coordinates":[-71.954935,45.396089],"type":"Point"},"properties":{"adresse":"3435 Rue Bel-Air Sherbrooke","cause_panne":0,"debut_panne":1797348196000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.955195,45.396037],"type":"Point"},"properties":{"adresse":"3445 Rue Bel-Air Sherbrooke","cause_panne":0,"debut_panne":1797348196000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.955485,45.395999],"type":"Point"},"properties":{"adresse":"3455 Rue Bel-Air Sherbrooke","cause_panne":0,"debut_panne":1797348196000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.955862,45.396374],"type":"Point"},"properties":{"adresse":"3645 Rue La Vérendrye Sherbrooke","cause_panne":0,"debut_panne":1797348196000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.955664,45.396412],"type":"Point"},"properties":{"adresse":"3655 Rue La Vérendrye Sherbrooke","cause_panne":0,"debut_panne":1797348196000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.955417,45.39643],"type":"Point"},"properties":{"adresse":"3665 Rue La Vérendrye Sherbrooke","cause_panne":0,"debut_panne":1797348196000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.955185,45.396467],"type":"Point"},"properties":{"adresse":"3675 Rue La Vérendrye Sherbrooke","cause_panne":0,"debut_panne":1797348196000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
 ]}
