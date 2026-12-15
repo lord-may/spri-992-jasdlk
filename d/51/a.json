@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.759729,45.467073],"type":"Point"},"properties":{"adresse":"617 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.760635,45.467624],"type":"Point"},"properties":{"adresse":"651 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.759846,45.467967],"type":"Point"},"properties":{"adresse":"656 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.759846,45.467967],"type":"Point"},"properties":{"adresse":"656 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.76084,45.468477],"type":"Point"},"properties":{"adresse":"674 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
+{"geometry":{"coordinates":[-71.759729,45.467073],"type":"Point"},"properties":{"adresse":"617 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.760635,45.467624],"type":"Point"},"properties":{"adresse":"651 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.759846,45.467967],"type":"Point"},"properties":{"adresse":"656 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.759846,45.467967],"type":"Point"},"properties":{"adresse":"656 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.76084,45.468477],"type":"Point"},"properties":{"adresse":"674 Chemin Deblois Ascot Corner","cause_panne":0,"debut_panne":1797294135000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
 ]}
