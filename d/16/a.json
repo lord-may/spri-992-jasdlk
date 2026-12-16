@@ -1,3 +1,7 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-79.39024,43.89204],"type":"Point"},"properties":{"CURCUST":1,"CaseIDOnMap":874835,"EstRestoreTime":1797541200000,"INITCUST":1,"OBJECTID":1,"OutageCausePublic":"Undetermined problem, issue under investigation","OutageTime":1797346080000,"PUBLICMSG":null,"ShowOnMap":1},"type":"Feature"},
+{"geometry":{"coordinates":[-79.5314,43.79722],"type":"Point"},"properties":{"CURCUST":1,"CaseIDOnMap":874849,"EstRestoreTime":null,"INITCUST":1,"OBJECTID":2,"OutageCausePublic":"Equipment failure","OutageTime":1797352320000,"PUBLICMSG":null,"ShowOnMap":1},"type":"Feature"},
+{"geometry":{"coordinates":[-79.573082,43.569465],"type":"Point"},"properties":{"CURCUST":1,"CaseIDOnMap":9163937,"EstRestoreTime":1797372000000,"INITCUST":1349,"OBJECTID":5,"OutageCausePublic":"Issue under investigation","OutageTime":1797275794000,"PUBLICMSG":"None","ShowOnMap":1},"type":"Feature"},
+{"geometry":{"coordinates":[-79.623982,43.692534],"type":"Point"},"properties":{"CURCUST":2,"CaseIDOnMap":9163967,"EstRestoreTime":1797372000000,"INITCUST":2,"OBJECTID":3,"OutageCausePublic":"Issue under investigation","OutageTime":1797345286000,"PUBLICMSG":"None","ShowOnMap":1},"type":"Feature"},
+{"geometry":{"coordinates":[-79.623982,43.692534],"type":"Point"},"properties":{"CURCUST":3,"CaseIDOnMap":9163970,"EstRestoreTime":1797372000000,"INITCUST":3,"OBJECTID":4,"OutageCausePublic":"Issue under investigation","OutageTime":1797346281000,"PUBLICMSG":"None","ShowOnMap":1},"type":"Feature"}
 ]}
