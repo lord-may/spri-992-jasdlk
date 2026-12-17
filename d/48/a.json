@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-114.226374,54.02946],"type":"Point"},"properties":{"cause":"PPO Vegetation Maintenance","code":"130","crewAssigned":false,"customersOutInitially":42,"customersOutNow":42,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-17T13:30:00-06:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-17T11:07:19.387-06:00","outageName":"","outagePoint":{"lat":54.02945970076149,"lng":-114.22637376172496},"outageRecID":"2026-12-17-0197","outageStartTime":"2026-12-17T10:00:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
