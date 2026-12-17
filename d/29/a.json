@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-79.277632,43.012562],"type":"Point"},"properties":{"averageLatitude":43.012562341199995,"averageLongitude":-79.2776319864,"cause":"Planned Outage","crewsDispatched":true,"deviceTypeId":0,"estimatedRestoration":"2026-12-17T14:00:00","estimatedStart":"2026-12-17T12:00:00","isManualOutage":false,"isProposed":false,"meters":[],"numImpactedMeters":5,"numOriginalImpactedMeters":5,"outageId":16525,"outageSourceDeviceID":"","planned":true},"type":"Feature"}
+
 ]}
