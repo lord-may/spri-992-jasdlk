@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-53.976634,47.257919],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":81,"ID":113204428,"NLP_ALERT_REMARKS":null,"OBJECTID":68734,"POLYGONS_AFFECTED":"Freshwater - Jerseyside","REGIONNAME":"Avalon","TIME_OUTAGE":1797463041000,"TIME_RESTORED_EST":1797478200000,"X":230886.6123,"Y":5235858.7112},"type":"Feature"}
+{"geometry":{"coordinates":[-53.976634,47.257919],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"Crew Assigned","CUSTOMER_COUNT":81,"ID":113204428,"NLP_ALERT_REMARKS":null,"OBJECTID":68736,"POLYGONS_AFFECTED":"Freshwater - Jerseyside","REGIONNAME":"Avalon","TIME_OUTAGE":1797463041000,"TIME_RESTORED_EST":1797478200000,"X":230886.6123,"Y":5235858.7112},"type":"Feature"}
 ]}
