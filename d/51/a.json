@@ -1,8 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.842738,45.407584],"type":"Point"},"properties":{"adresse":"2105 Rue Huot Sherbrooke","cause_panne":0,"debut_panne":1797606434000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.842752,45.407216],"type":"Point"},"properties":{"adresse":"2120 Rue Huot Sherbrooke","cause_panne":0,"debut_panne":1797606434000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.842418,45.407597],"type":"Point"},"properties":{"adresse":"2125 Rue Huot Sherbrooke","cause_panne":0,"debut_panne":1797606434000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.842458,45.40717],"type":"Point"},"properties":{"adresse":"2130 Rue Huot Sherbrooke","cause_panne":0,"debut_panne":1797606434000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.842183,45.407592],"type":"Point"},"properties":{"adresse":"2139 Rue Huot Sherbrooke","cause_panne":0,"debut_panne":1797606434000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.842177,45.4072],"type":"Point"},"properties":{"adresse":"2140 Rue Huot Sherbrooke","cause_panne":0,"debut_panne":1797606434000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
+
 ]}
