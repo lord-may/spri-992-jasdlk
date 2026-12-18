@@ -1,3 +1,7 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.97996,45.379062],"type":"Point"},"properties":{"adresse":"1387 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1797562575000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.980122,45.3792],"type":"Point"},"properties":{"adresse":"1395 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1797562575000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.980284,45.379344],"type":"Point"},"properties":{"adresse":"1401 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1797562575000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.980475,45.37951],"type":"Point"},"properties":{"adresse":"1405 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1797562575000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.980641,45.379647],"type":"Point"},"properties":{"adresse":"1411 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1797562575000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
 ]}
