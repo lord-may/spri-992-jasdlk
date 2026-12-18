@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-58.996733,48.649232],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":125,"ID":113204597,"NLP_ALERT_REMARKS":null,"OBJECTID":68909,"POLYGONS_AFFECTED":"Lourdes-Black Duck Brook","REGIONNAME":"Stephenville","TIME_OUTAGE":1797601070000,"TIME_RESTORED_EST":1797613200000,"X":-136917.9658,"Y":5407462.171},"type":"Feature"}
+{"geometry":{"coordinates":[-58.996733,48.649232],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":null,"CUSTOMER_COUNT":125,"ID":113204597,"NLP_ALERT_REMARKS":null,"OBJECTID":68910,"POLYGONS_AFFECTED":"Lourdes-Black Duck Brook","REGIONNAME":"Stephenville","TIME_OUTAGE":1797601070000,"TIME_RESTORED_EST":1797613200000,"X":-136917.9658,"Y":5407462.171},"type":"Feature"}
 ]}
