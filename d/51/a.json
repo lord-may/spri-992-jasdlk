@@ -1,12 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.905037,45.401002],"type":"Point"},"properties":{"adresse":"163 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.905037,45.401002],"type":"Point"},"properties":{"adresse":"165 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.905076,45.401176],"type":"Point"},"properties":{"adresse":"171 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.905047,45.401904],"type":"Point"},"properties":{"adresse":"213 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.905047,45.401904],"type":"Point"},"properties":{"adresse":"215 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.905047,45.401904],"type":"Point"},"properties":{"adresse":"217 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.905041,45.402045],"type":"Point"},"properties":{"adresse":"229 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.905047,45.402113],"type":"Point"},"properties":{"adresse":"231 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.905038,45.40224],"type":"Point"},"properties":{"adresse":"243 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.905031,45.402302],"type":"Point"},"properties":{"adresse":"245 Rue du Québec Sherbrooke","cause_panne":0,"debut_panne":1797598575000,"retablissement_panne":1797601500000,"statut_panne":1},"type":"Feature"}
+
 ]}
