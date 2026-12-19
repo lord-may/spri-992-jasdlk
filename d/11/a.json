@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-57.807986,48.96151],"type":"Point"},"properties":{"CAUSE":"Equipment Problems","CREW_STATUS":null,"CUSTOMER_COUNT":634,"ID":113204635,"NLP_ALERT_REMARKS":"Pole fire 1/2 km to 1 km east of Steady  Brookon on the TCH","OBJECTID":68925,"POLYGONS_AFFECTED":"Humber Valley Resort,Little Rapids-Humber Village,Steady Brook","REGIONNAME":"Corner Brook","TIME_OUTAGE":1797656412000,"TIME_RESTORED_EST":1797665400000,"X":-47188.1671000002,"Y":5435955.1971},"type":"Feature"}
 ]}
