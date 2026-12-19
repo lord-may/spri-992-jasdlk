@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-111.826005,49.966192],"type":"Point"},"properties":{"cause":"Heavy Winds","code":"510","crewAssigned":false,"customersOutInitially":39,"customersOutNow":39,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-19T00:42:09-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T23:07:46.057-06:00","outageName":"","outagePoint":{"lat":49.96619175798274,"lng":-111.82600537630512},"outageRecID":"2026-12-18-0208","outageStartTime":"2026-12-18T21:42:09-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
