@@ -1,12 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.900271,45.432846],"type":"Point"},"properties":{"adresse":"1910 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.900594,45.432777],"type":"Point"},"properties":{"adresse":"1911 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.900167,45.433243],"type":"Point"},"properties":{"adresse":"1920 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.900939,45.433191],"type":"Point"},"properties":{"adresse":"1921 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.900251,45.433521],"type":"Point"},"properties":{"adresse":"1930 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.900918,45.433451],"type":"Point"},"properties":{"adresse":"1931 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.900244,45.433813],"type":"Point"},"properties":{"adresse":"1940 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.900919,45.43376],"type":"Point"},"properties":{"adresse":"1941 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.900233,45.434136],"type":"Point"},"properties":{"adresse":"1950 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.900949,45.434059],"type":"Point"},"properties":{"adresse":"1951 Rue du Terroir Sherbrooke","cause_panne":0,"debut_panne":1797792075000,"retablissement_panne":1797798600000,"statut_panne":1},"type":"Feature"}
+
 ]}
