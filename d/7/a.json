@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-70.652285,45.801061],"type":"Point"},"properties":{"cause":"","clients":12,"debut":"2026-12-20 00:15:20","fin":"","msg":"","mun":"5524","nu":"","statut":"R","type":"P","xy":"[-70.65228472675886, 45.80106100463206]"},"type":"Feature"},
 {"geometry":{"coordinates":[-71.430168,46.413305],"type":"Point"},"properties":{"cause":"","clients":1120,"debut":"2026-12-20 01:41:12","fin":"2026-12-20 03:45:00","msg":"","mun":"7746","nu":"","statut":"R","type":"P","xy":"[-71.43016753713566, 46.41330451941308]"},"type":"Feature"},
-{"geometry":{"coordinates":[-73.528764,45.595122],"type":"Point"},"properties":{"cause":"","clients":1596,"debut":"2026-12-20 01:27:44","fin":"","msg":"","mun":"1000","nu":"","statut":"R","type":"P","xy":"[-73.5287640382888, 45.59512155751311]"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.528764,45.595122],"type":"Point"},"properties":{"cause":"","clients":1596,"debut":"2026-12-20 01:27:44","fin":"2026-12-20 04:00:00","msg":"","mun":"1000","nu":"","statut":"R","type":"P","xy":"[-73.5287640382888, 45.59512155751311]"},"type":"Feature"},
+{"geometry":{"coordinates":[-73.539858,45.591127],"type":"Point"},"properties":{"cause":"","clients":1,"debut":"2026-12-20 01:27:41","fin":"2026-12-20 04:15:00","msg":"","mun":"1000","nu":"","statut":"A","type":"P","xy":"[-73.53985833527656, 45.591126727809595]"},"type":"Feature"},
 {"geometry":{"coordinates":[-73.648441,45.493403],"type":"Point"},"properties":{"cause":"","clients":494,"debut":"2026-12-19 19:32:24","fin":"2026-12-20 07:15:00","msg":"","mun":"1000","nu":"","statut":"L","type":"P","xy":"[-73.64844084362821, 45.493403212939256]"},"type":"Feature"}
 ]}
