@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-113.720731,53.361194],"type":"Point"},"properties":{"CustomersAffected":32,"EstimatedRestore":"2026-12-20T20:30:00","IsPlanned":1,"MarkerCoordinate":{"Latitude":53.3611940317237,"Longitude":-113.72073126721023},"Number":"20741568","OutageStart":"2026-12-20T14:36:42","Reason":"PPO Process - Construction","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"}
 ]}
