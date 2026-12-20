@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-79.89354,44.746252],"type":"Point"},"properties":{"CAUSE":"Transformer Replacement","COMMENTS":"ETR 3:00PM - 4:00PM","CREW":"Yes","CUSTOMERS":23,"ETR":"1","GlobalID":"f3da26d9-c5cd-4ad8-8b16-bc277c794a26","INCIDENTID":null,"OBJECTID":2555,"PLANNED":"No","PLANNEDDATE":1797795640000,"STATUS":"Active"},"type":"Feature"}
 ]}
