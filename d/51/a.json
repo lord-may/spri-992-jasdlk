@@ -1,14 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.987013,45.360849],"type":"Point"},"properties":{"adresse":"5605 Rue Hériot Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.986998,45.360266],"type":"Point"},"properties":{"adresse":"5645 Rue Hériot Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.987599,45.36038],"type":"Point"},"properties":{"adresse":"5654 Rue Hercule Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.986996,45.360113],"type":"Point"},"properties":{"adresse":"5655 Rue Hériot Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.987603,45.360215],"type":"Point"},"properties":{"adresse":"5664 Rue Hercule Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.987001,45.359963],"type":"Point"},"properties":{"adresse":"5665 Rue Hériot Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.987598,45.360011],"type":"Point"},"properties":{"adresse":"5674 Rue Hercule Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.987004,45.35983],"type":"Point"},"properties":{"adresse":"5675 Rue Hériot Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.987039,45.359686],"type":"Point"},"properties":{"adresse":"5683 Rue Hériot Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.987593,45.35988],"type":"Point"},"properties":{"adresse":"5684 Rue Hercule Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.986997,45.359554],"type":"Point"},"properties":{"adresse":"5693 Rue Hériot Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.987594,45.359522],"type":"Point"},"properties":{"adresse":"5704 Rue Hercule Sherbrooke","cause_panne":0,"debut_panne":1797780915000,"retablissement_panne":1797785100000,"statut_panne":1},"type":"Feature"}
+
 ]}
