@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-52.881858,47.565735],"type":"Point"},"properties":{"CAUSE":"Equipment Problems","CREW_STATUS":"Completed","CUSTOMER_COUNT":81,"ID":113204666,"NLP_ALERT_REMARKS":null,"OBJECTID":68943,"POLYGONS_AFFECTED":"St. Phillips (Olivia Pl-Dans Rd)","REGIONNAME":"St. Johns","TIME_OUTAGE":1797804920000,"TIME_RESTORED_EST":1797814800000,"X":313688.8551,"Y":5269622.0055},"type":"Feature"}
+
 ]}
