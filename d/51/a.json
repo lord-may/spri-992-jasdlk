@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.893925,45.423797],"type":"Point"},"properties":{"adresse":"1269 Rue Dornier Sherbrooke","cause_panne":0,"debut_panne":1797860418000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
 ]}
