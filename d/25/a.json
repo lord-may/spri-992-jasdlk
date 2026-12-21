@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-79.164609,42.890934],"type":"Point"},"properties":{"cause":"122 Distributor - Construction","code":"122","crewAssigned":false,"customersOutInitially":8,"customersOutNow":8,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-21T10:25:47.933-05:00","outageName":"","outagePoint":{"lat":42.89093383337703,"lng":-79.16460933698815},"outageRecID":"2026-12-21-0137","outageStartTime":"2026-12-21T10:10:00-05:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
