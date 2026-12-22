@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[[-63.196139,46.218005],[-63.196258,46.218311],[-63.196748,46.218227]],"type":"LineString"},"properties":{"Lines_Out":"CL54539","Shape__Length":74.1103741124546,"Type":1,"calc_job_est_completion_date":1797889553000,"calc_job_est_completion_text":"Dec 21, 2026 9:45 PM","customers_out":1,"job_est_completion_date":1797889553000,"outage_id":172504,"outage_type":"JOB","probable_cause":"047833 ","public_crew_status_desc":"Crew assigned.","public_job_cause_desc":"Pending."},"type":"Feature"},
-{"geometry":{"coordinates":[[-63.198194,46.221278],[-63.19795,46.220783],[-63.197715,46.220266],[-63.197472,46.21976],[-63.197234,46.219246],[-63.19697,46.218726],[-63.196748,46.218227]],"type":"LineString"},"properties":{"Lines_Out":"CL54539","Shape__Length":357.04817358693225,"Type":1,"calc_job_est_completion_date":1797889553000,"calc_job_est_completion_text":"Dec 21, 2026 9:45 PM","customers_out":1,"job_est_completion_date":1797889553000,"outage_id":172504,"outage_type":"JOB","probable_cause":"047833 ","public_crew_status_desc":"Crew assigned.","public_job_cause_desc":"Pending."},"type":"Feature"}
+
 ]}
