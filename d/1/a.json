@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-114.735183,51.795166],"type":"Point"},"properties":{"CustomersAffected":173,"EstimatedRestore":null,"IsPlanned":0,"MarkerCoordinate":{"Latitude":51.795165748732664,"Longitude":-114.73518271748415},"Number":"20741621","OutageStart":"2026-12-22T07:15:13","Reason":"Unknown","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"}
+{"geometry":{"coordinates":[-114.735183,51.795166],"type":"Point"},"properties":{"CustomersAffected":173,"EstimatedRestore":null,"IsPlanned":0,"MarkerCoordinate":{"Latitude":51.795165748732664,"Longitude":-114.73518271748415},"Number":"20741621","OutageStart":"2026-12-22T07:15:13","Reason":"Ice/Snow Build Up On Equipment","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"}
 ]}
