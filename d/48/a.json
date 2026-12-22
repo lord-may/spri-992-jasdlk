@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-114.737681,51.736939],"type":"Point"},"properties":{"cause":"Ice/Snow/Frost Build up on Equipment","code":"530","crewAssigned":false,"customersOutInitially":58,"customersOutNow":58,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-22T06:00:00-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-22T03:41:29.267-06:00","outageName":"","outagePoint":{"lat":51.73693910217423,"lng":-114.737681006842},"outageRecID":"2026-12-22-0222","outageStartTime":"2026-12-22T01:14:18-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
