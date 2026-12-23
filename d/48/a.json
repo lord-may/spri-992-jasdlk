@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-112.12049,49.880848],"type":"Point"},"properties":{"cause":"Conductor sag or Inadequate clearance","code":"325","crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-23T16:12:40-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-23T13:15:08-06:00","outageName":"","outagePoint":{"lat":49.880848158370526,"lng":-112.12049007024301},"outageRecID":"2026-12-23-0262","outageStartTime":"2026-12-23T13:12:40-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
