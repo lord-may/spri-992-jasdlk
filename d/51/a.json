@@ -1,9 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.938356,45.406291],"type":"Point"},"properties":{"adresse":"465 Rue Irène-Couture Sherbrooke","cause_panne":0,"debut_panne":1798040055000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.938821,45.406371],"type":"Point"},"properties":{"adresse":"470 Rue Montmagny Sherbrooke","cause_panne":0,"debut_panne":1798040055000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.938244,45.406541],"type":"Point"},"properties":{"adresse":"475 Rue Irène-Couture Sherbrooke","cause_panne":0,"debut_panne":1798040055000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.938737,45.406627],"type":"Point"},"properties":{"adresse":"480 Rue Montmagny Sherbrooke","cause_panne":0,"debut_panne":1798040055000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.938662,45.406841],"type":"Point"},"properties":{"adresse":"500 Rue Montmagny Sherbrooke","cause_panne":0,"debut_panne":1798040055000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.938169,45.406929],"type":"Point"},"properties":{"adresse":"530 Rue Montmagny Sherbrooke","cause_panne":0,"debut_panne":1798040055000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.937936,45.407326],"type":"Point"},"properties":{"adresse":"535 Rue Montmagny Sherbrooke","cause_panne":0,"debut_panne":1798040055000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
+
 ]}
