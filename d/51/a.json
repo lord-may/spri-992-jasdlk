@@ -1,3 +1,15 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.926653,45.383339],"type":"Point"},"properties":{"adresse":"1455 Boulevard de l'Université Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.927157,45.383679],"type":"Point"},"properties":{"adresse":"1510 Rue Cabana Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.927143,45.383463],"type":"Point"},"properties":{"adresse":"1520 Rue Cabana Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.927654,45.383479],"type":"Point"},"properties":{"adresse":"1521 Rue Cabana Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.927138,45.383319],"type":"Point"},"properties":{"adresse":"1530 Rue Cabana Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.927665,45.383325],"type":"Point"},"properties":{"adresse":"1531 Rue Cabana Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.926133,45.383704],"type":"Point"},"properties":{"adresse":"2160 Rue Bachand Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.926342,45.383698],"type":"Point"},"properties":{"adresse":"2170 Rue Bachand Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.926342,45.383698],"type":"Point"},"properties":{"adresse":"2172 Rue Bachand Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.926598,45.383701],"type":"Point"},"properties":{"adresse":"2180 Rue Bachand Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.92676,45.384064],"type":"Point"},"properties":{"adresse":"2191 Rue Bachand Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.926767,45.383718],"type":"Point"},"properties":{"adresse":"2192 Rue Bachand Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.92698,45.38372],"type":"Point"},"properties":{"adresse":"2200 Rue Bachand Sherbrooke","cause_panne":0,"debut_panne":1798057395000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
 ]}
