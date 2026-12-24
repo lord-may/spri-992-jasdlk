@@ -1,3 +1,11 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.974084,45.370651],"type":"Point"},"properties":{"adresse":"4706 Rue de Contrecoeur Sherbrooke","cause_panne":3,"debut_panne":1798135335000,"retablissement_panne":1798142400000,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.973856,45.37067],"type":"Point"},"properties":{"adresse":"4710 Rue de Contrecoeur Sherbrooke","cause_panne":3,"debut_panne":1798135335000,"retablissement_panne":1798142400000,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.973571,45.371042],"type":"Point"},"properties":{"adresse":"4713 Rue de Contrecoeur Sherbrooke","cause_panne":3,"debut_panne":1798135335000,"retablissement_panne":1798142400000,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.973627,45.370652],"type":"Point"},"properties":{"adresse":"4714 Rue de Contrecoeur Sherbrooke","cause_panne":3,"debut_panne":1798135335000,"retablissement_panne":1798142400000,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.97332,45.371032],"type":"Point"},"properties":{"adresse":"4717 Rue de Contrecoeur Sherbrooke","cause_panne":3,"debut_panne":1798135335000,"retablissement_panne":1798142400000,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.973088,45.371019],"type":"Point"},"properties":{"adresse":"4723 Rue de Contrecoeur Sherbrooke","cause_panne":3,"debut_panne":1798135335000,"retablissement_panne":1798142400000,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.972831,45.371031],"type":"Point"},"properties":{"adresse":"4727 Rue de Contrecoeur Sherbrooke","cause_panne":3,"debut_panne":1798135335000,"retablissement_panne":1798142400000,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.97235,45.370723],"type":"Point"},"properties":{"adresse":"4734 Rue de Contrecoeur Sherbrooke","cause_panne":3,"debut_panne":1798135335000,"retablissement_panne":1798142400000,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.972187,45.370831],"type":"Point"},"properties":{"adresse":"4738 Rue de Contrecoeur Sherbrooke","cause_panne":3,"debut_panne":1798135335000,"retablissement_panne":1798142400000,"statut_panne":1},"type":"Feature"}
 ]}
