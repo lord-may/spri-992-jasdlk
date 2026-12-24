@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-52.722497,47.567474],"type":"Point"},"properties":{"CAUSE":"Severe Weather Conditions\r\n","CREW_STATUS":"","CUSTOMER_COUNT":26,"ID":113209137,"NLP_ALERT_REMARKS":null,"OBJECTID":94772,"POLYGONS_AFFECTED":"Rabbittown (Mayor Ave-Cairo St)","REGIONNAME":"St. Johns","TIME_OUTAGE":1797884242000,"TIME_RESTORED_EST":1798140600000,"X":325678.7689,"Y":5269845.8984},"type":"Feature"}
+{"geometry":{"coordinates":[-52.722497,47.567474],"type":"Point"},"properties":{"CAUSE":"Severe Weather Conditions\r\n","CREW_STATUS":"","CUSTOMER_COUNT":26,"ID":113209137,"NLP_ALERT_REMARKS":null,"OBJECTID":94774,"POLYGONS_AFFECTED":"Rabbittown (Mayor Ave-Cairo St)","REGIONNAME":"St. Johns","TIME_OUTAGE":1797884242000,"TIME_RESTORED_EST":1798140600000,"X":325678.7689,"Y":5269845.8984},"type":"Feature"}
 ]}
