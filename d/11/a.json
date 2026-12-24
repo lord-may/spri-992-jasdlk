@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-52.73462,47.538123],"type":"Point"},"properties":{"CAUSE":"Severe Weather Conditions\r\n","CREW_STATUS":"En Route","CUSTOMER_COUNT":29,"ID":113207003,"NLP_ALERT_REMARKS":null,"OBJECTID":94784,"POLYGONS_AFFECTED":"Foran St-Shaw St","REGIONNAME":"St. Johns","TIME_OUTAGE":1797890667000,"TIME_RESTORED_EST":1798151400000,"X":324777.8022,"Y":5266579.7903},"type":"Feature"},
+{"geometry":{"coordinates":[-52.735134,47.539052],"type":"Point"},"properties":{"CAUSE":"Severe Weather Conditions\r\n","CREW_STATUS":"En Route","CUSTOMER_COUNT":29,"ID":113207003,"NLP_ALERT_REMARKS":null,"OBJECTID":94785,"POLYGONS_AFFECTED":"Foran St-Shaw St","REGIONNAME":"St. Johns","TIME_OUTAGE":1797890667000,"TIME_RESTORED_EST":1798151400000,"X":324738.7316,"Y":5266682.8639},"type":"Feature"}
 ]}
