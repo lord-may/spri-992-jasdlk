@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-79.49189,43.65479],[-79.49115,43.65495],[-79.49074,43.65513],[-79.49009,43.65628],[-79.48995,43.65678],[-79.49012,43.65717],[-79.49023,43.65743],[-79.49053,43.65737],[-79.49193,43.65499],[-79.49189,43.65479]]],"type":"Polygon"},{"coordinates":[-79.49083,43.65602],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"On site","orig":"On site"},"cust_a":{"val":82},"etr":"2026-12-25T05:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-24T20:34Z","title":"Area Outage"},"type":"Feature"}
 ]}
