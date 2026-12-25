@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-58.383072,49.101663],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"","CUSTOMER_COUNT":82,"ID":113209441,"NLP_ALERT_REMARKS":null,"OBJECTID":94806,"POLYGONS_AFFECTED":"Lark Harbour","REGIONNAME":"Corner Brook","TIME_OUTAGE":1798221039000,"TIME_RESTORED_EST":null,"X":-88165.1430000002,"Y":5454361.0647},"type":"Feature"},
+{"geometry":{"coordinates":[-52.743254,47.60207],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"","CUSTOMER_COUNT":51,"ID":113209476,"NLP_ALERT_REMARKS":null,"OBJECTID":94807,"POLYGONS_AFFECTED":"Airport Heights (Gairlock St-Cherokee Dr)","REGIONNAME":"St. Johns","TIME_OUTAGE":1798224531000,"TIME_RESTORED_EST":null,"X":324104.265,"Y":5273686.5443},"type":"Feature"}
 ]}
