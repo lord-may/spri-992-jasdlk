@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-53.895698,48.356463],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"","CUSTOMER_COUNT":247,"ID":113209524,"NLP_ALERT_REMARKS":null,"OBJECTID":94831,"POLYGONS_AFFECTED":"Lethbridge - Brooklyn,Portland - Winterbrook","REGIONNAME":"Clarenville","TIME_OUTAGE":1798241895000,"TIME_RESTORED_EST":null,"X":238426.5179,"Y":5357914.8124},"type":"Feature"}
 ]}
