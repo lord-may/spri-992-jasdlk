@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-75.91194,45.24],[-75.91175,45.24008],[-75.90622,45.24362],[-75.90581,45.24389],[-75.90575,45.24402],[-75.90796,45.24602],[-75.90848,45.24645],[-75.90876,45.24668],[-75.91092,45.24726],[-75.91759,45.24842],[-75.91833,45.24833],[-75.91755,45.24207],[-75.91734,45.24194],[-75.91412,45.24048],[-75.91194,45.24]]],"type":"Polygon"},{"coordinates":[-75.91286,45.24432],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Pending Classification","fr-CA":"En attente de classification"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Crew assigned","fr-CA":"Équipe affectée","orig":"Dispatched"},"cust_a":{"val":457},"etr":"2026-12-25T21:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-25T17:18:41Z","title":"Area Outage"},"type":"Feature"}
 ]}
