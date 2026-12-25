@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-79.584268,43.599044],"type":"Point"},"properties":{"CURCUST":1,"CaseIDOnMap":9164193,"EstRestoreTime":1797879600000,"INITCUST":1,"OBJECTID":1,"OutageCausePublic":"Flooding impacting equipment","OutageTime":1797864375000,"PUBLICMSG":"None","ShowOnMap":1},"type":"Feature"},
-{"geometry":{"coordinates":[-79.756361,43.237769],"type":"Point"},"properties":{"CURCUST":993,"CaseIDOnMap":9164305,"EstRestoreTime":1798192800000,"INITCUST":1066,"OBJECTID":2,"OutageCausePublic":"Issue under investigation","OutageTime":1798176781000,"PUBLICMSG":"None","ShowOnMap":1},"type":"Feature"}
+{"geometry":{"coordinates":[-79.584268,43.599044],"type":"Point"},"properties":{"CURCUST":1,"CaseIDOnMap":9164193,"EstRestoreTime":1797879600000,"INITCUST":1,"OBJECTID":1,"OutageCausePublic":"Flooding impacting equipment","OutageTime":1797864375000,"PUBLICMSG":"None","ShowOnMap":1},"type":"Feature"}
 ]}
