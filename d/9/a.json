@@ -294,5 +294,6 @@
 {"geometry":{"coordinates":[-63.76,44.73],"type":"Point"},"properties":{"cause":"High Winds","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-26T18:00:00-0400","start":"2026-12-26T04:15:48-0400","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-64.31,44.47],"type":"Point"},"properties":{"cause":"High Winds","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-26T18:00:00-0400","start":"2026-12-26T04:19:54-0400","title":"Outage Information"},"type":"Feature"},
 {"geometry":{"coordinates":[-65.31,43.75],"type":"Point"},"properties":{"cause":"High Winds","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-26T18:00:00-0400","start":"2026-12-26T04:48:23-0400","title":"Outage Information"},"type":"Feature"},
-{"geometry":{"coordinates":[-64.39,45.09],"type":"Point"},"properties":{"cause":"High Winds","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-26T18:00:00-0400","start":"2026-12-26T04:51:29-0400","title":"Outage Information"},"type":"Feature"}
+{"geometry":{"coordinates":[-64.39,45.09],"type":"Point"},"properties":{"cause":"High Winds","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-26T18:00:00-0400","start":"2026-12-26T04:51:29-0400","title":"Outage Information"},"type":"Feature"},
+{"geometry":{"coordinates":[-62.58177,45.43849],"type":"Point"},"properties":{"cause":"High Winds","cluster":false,"cust_a":{"masked":true,"val":4},"etr":"2026-12-26T18:00:00-0400","start":"2026-12-26T05:08:49-0400","title":"Outage Information"},"type":"Feature"}
 ]}
