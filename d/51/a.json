@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.878998,45.302155],"type":"Point"},"properties":{"adresse":"500 Chemin de Courval Waterville","cause_panne":0,"debut_panne":1798344554000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.878073,45.29994],"type":"Point"},"properties":{"adresse":"525 Chemin de Courval Waterville","cause_panne":0,"debut_panne":1798344554000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
-{"geometry":{"coordinates":[-71.878725,45.302633],"type":"Point"},"properties":{"adresse":"600 Chemin de Courval Waterville","cause_panne":0,"debut_panne":1798344554000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
+
 ]}
