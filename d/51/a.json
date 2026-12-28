@@ -1,3 +1,17 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.917531,45.406566],"type":"Point"},"properties":{"adresse":"554 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.917198,45.406605],"type":"Point"},"properties":{"adresse":"562 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.917198,45.406605],"type":"Point"},"properties":{"adresse":"564 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.91758,45.406964],"type":"Point"},"properties":{"adresse":"571 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.91758,45.406964],"type":"Point"},"properties":{"adresse":"571 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.91758,45.406964],"type":"Point"},"properties":{"adresse":"573 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.917513,45.407181],"type":"Point"},"properties":{"adresse":"579 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.917513,45.407181],"type":"Point"},"properties":{"adresse":"581 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.917513,45.407181],"type":"Point"},"properties":{"adresse":"583 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.917518,45.407524],"type":"Point"},"properties":{"adresse":"593 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.917524,45.407578],"type":"Point"},"properties":{"adresse":"595 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.916958,45.40749],"type":"Point"},"properties":{"adresse":"596 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.916958,45.40749],"type":"Point"},"properties":{"adresse":"596 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.917512,45.407655],"type":"Point"},"properties":{"adresse":"599 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.917512,45.407655],"type":"Point"},"properties":{"adresse":"601 Rue Malouin Sherbrooke","cause_panne":0,"debut_panne":1798450695000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
 ]}
