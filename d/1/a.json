@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-113.361424,52.521381],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":"2026-12-29T21:30:00","IsPlanned":1,"MarkerCoordinate":{"Latitude":52.52138124320231,"Longitude":-113.36142394887554},"Number":"20741784","OutageStart":"2026-12-29T16:41:47","Reason":"PLT Notified - High Load Move","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"}
+
 ]}
