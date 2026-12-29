@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-52.89777,47.515603],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"","CUSTOMER_COUNT":102,"ID":113210104,"NLP_ALERT_REMARKS":null,"OBJECTID":95252,"POLYGONS_AFFECTED":"Topsail Pond (Fowlers Rd-Damien St)","REGIONNAME":"St. Johns","TIME_OUTAGE":1798572303000,"TIME_RESTORED_EST":null,"X":312498.897,"Y":5264047.1602},"type":"Feature"}
+{"geometry":{"coordinates":[-52.89777,47.515603],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"En Route","CUSTOMER_COUNT":102,"ID":113210104,"NLP_ALERT_REMARKS":null,"OBJECTID":95254,"POLYGONS_AFFECTED":"Topsail Pond (Fowlers Rd-Damien St)","REGIONNAME":"St. Johns","TIME_OUTAGE":1798572303000,"TIME_RESTORED_EST":null,"X":312498.897,"Y":5264047.1602},"type":"Feature"}
 ]}
