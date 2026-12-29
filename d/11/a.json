@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-54.485414,49.28515],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"","CUSTOMER_COUNT":566,"ID":113210043,"NLP_ALERT_REMARKS":null,"OBJECTID":95231,"POLYGONS_AFFECTED":"Aspen Cove - Ladle Cove,Musgrave Harbour","REGIONNAME":"Gander","TIME_OUTAGE":1798559539000,"TIME_RESTORED_EST":1798567200000,"X":196743.6536,"Y":5461854.3559},"type":"Feature"}
+{"geometry":{"coordinates":[-54.485414,49.28515],"type":"Point"},"properties":{"CAUSE":"Unknown","CREW_STATUS":"","CUSTOMER_COUNT":566,"ID":113210043,"NLP_ALERT_REMARKS":null,"OBJECTID":95232,"POLYGONS_AFFECTED":"Aspen Cove - Ladle Cove,Musgrave Harbour","REGIONNAME":"Gander","TIME_OUTAGE":1798559539000,"TIME_RESTORED_EST":1798567200000,"X":196743.6536,"Y":5461854.3559},"type":"Feature"}
 ]}
