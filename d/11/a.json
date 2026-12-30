@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-52.744298,47.55841],"type":"Point"},"properties":{"CAUSE":"Equipment Problems","CREW_STATUS":"","CUSTOMER_COUNT":34,"ID":113210150,"NLP_ALERT_REMARKS":null,"OBJECTID":95362,"POLYGONS_AFFECTED":"Valleyview Apartments","REGIONNAME":"St. Johns","TIME_OUTAGE":1798606200000,"TIME_RESTORED_EST":null,"X":324041.7446,"Y":5268832.5788},"type":"Feature"}
+{"geometry":{"coordinates":[-52.744298,47.55841],"type":"Point"},"properties":{"CAUSE":"Equipment Problems","CREW_STATUS":"","CUSTOMER_COUNT":34,"ID":113210150,"NLP_ALERT_REMARKS":null,"OBJECTID":95364,"POLYGONS_AFFECTED":"Valleyview Apartments","REGIONNAME":"St. Johns","TIME_OUTAGE":1798606200000,"TIME_RESTORED_EST":null,"X":324041.7446,"Y":5268832.5788},"type":"Feature"}
 ]}
