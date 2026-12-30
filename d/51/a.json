@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.822511,45.384176],"type":"Point"},"properties":{"adresse":"1695 Chemin Riverview Sherbrooke","cause_panne":0,"debut_panne":1798648994000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.82294,45.383714],"type":"Point"},"properties":{"adresse":"1715 Chemin Riverview Sherbrooke","cause_panne":0,"debut_panne":1798648994000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.82376,45.383271],"type":"Point"},"properties":{"adresse":"2390 Chemin Fearon Sherbrooke","cause_panne":0,"debut_panne":1798648994000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
 ]}
