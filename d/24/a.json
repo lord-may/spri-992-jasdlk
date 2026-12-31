@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-84.709477,46.966284],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-31T16:09:14.117-05:00","outageName":"T5222 043","outagePoint":{"lat":46.96628417039277,"lng":-84.70947704744529},"outageRecID":"2026-12-31-0136","outageStartTime":"2026-12-31T16:03:40-05:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
