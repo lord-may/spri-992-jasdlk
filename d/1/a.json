@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-114.771108,51.724318],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":"2026-12-31T23:30:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":51.72431814816312,"Longitude":-114.771107866415},"Number":"20741846","OutageStart":"2026-12-31T20:41:03","Reason":"Unknown","Schedule":[],"Status":"Under Investigation"},"type":"Feature"}
 ]}
