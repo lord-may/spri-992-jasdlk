@@ -1,17 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-71.98588,45.385976],"type":"Point"},"properties":{"adresse":"1591 Rue Menzel Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985892,45.386116],"type":"Point"},"properties":{"adresse":"1595 Rue Menzel Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985366,45.386194],"type":"Point"},"properties":{"adresse":"1596 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985366,45.386194],"type":"Point"},"properties":{"adresse":"1598 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985888,45.386293],"type":"Point"},"properties":{"adresse":"1599 Rue Menzel Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985366,45.386194],"type":"Point"},"properties":{"adresse":"1600 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985366,45.386194],"type":"Point"},"properties":{"adresse":"1602 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985881,45.386542],"type":"Point"},"properties":{"adresse":"1603 Rue Menzel Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985868,45.38672],"type":"Point"},"properties":{"adresse":"1609 Rue Menzel Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985307,45.386474],"type":"Point"},"properties":{"adresse":"1612 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985307,45.386474],"type":"Point"},"properties":{"adresse":"1614 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985307,45.386474],"type":"Point"},"properties":{"adresse":"1616 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985307,45.386474],"type":"Point"},"properties":{"adresse":"1618 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985345,45.38675],"type":"Point"},"properties":{"adresse":"1626 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
-{"geometry":{"coordinates":[-71.985345,45.38675],"type":"Point"},"properties":{"adresse":"1628 Boulevard du Mi-Vallon Sherbrooke","cause_panne":0,"debut_panne":1798825575000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
+
 ]}
