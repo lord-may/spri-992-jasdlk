@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-52.738851,47.564599],"type":"Point"},"properties":{"CAUSE":"Trees on Power Lines","CREW_STATUS":"On Site","CUSTOMER_COUNT":125,"ID":113210382,"NLP_ALERT_REMARKS":null,"OBJECTID":95475,"POLYGONS_AFFECTED":"Prince Philip Dr-Freshwater Rd","REGIONNAME":"St. Johns","TIME_OUTAGE":1798770318000,"TIME_RESTORED_EST":1798777800000,"X":324449.3935,"Y":5269522.0479},"type":"Feature"}
+{"geometry":{"coordinates":[-52.738851,47.564599],"type":"Point"},"properties":{"CAUSE":"Trees on Power Lines","CREW_STATUS":"On Site","CUSTOMER_COUNT":125,"ID":113210382,"NLP_ALERT_REMARKS":null,"OBJECTID":95477,"POLYGONS_AFFECTED":"Prince Philip Dr-Freshwater Rd","REGIONNAME":"St. Johns","TIME_OUTAGE":1798770318000,"TIME_RESTORED_EST":1798777800000,"X":324449.3935,"Y":5269522.0479},"type":"Feature"}
 ]}
