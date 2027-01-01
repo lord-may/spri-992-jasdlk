@@ -1,3 +1,12 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.924042,45.388471],"type":"Point"},"properties":{"adresse":"2017 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.924042,45.388471],"type":"Point"},"properties":{"adresse":"2019 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.924042,45.388471],"type":"Point"},"properties":{"adresse":"2021 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.924042,45.388471],"type":"Point"},"properties":{"adresse":"2021 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.924204,45.388093],"type":"Point"},"properties":{"adresse":"2050 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.924244,45.388448],"type":"Point"},"properties":{"adresse":"2051 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.924393,45.388096],"type":"Point"},"properties":{"adresse":"2062 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.924446,45.388429],"type":"Point"},"properties":{"adresse":"2063 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.92462,45.388088],"type":"Point"},"properties":{"adresse":"2070 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"},
+{"geometry":{"coordinates":[-71.92481,45.388067],"type":"Point"},"properties":{"adresse":"2082 Rue Denault Sherbrooke","cause_panne":0,"debut_panne":1798777332000,"retablissement_panne":null,"statut_panne":1},"type":"Feature"}
 ]}
