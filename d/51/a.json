@@ -1,3 +1,10 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-71.760453,45.45302],"type":"Point"},"properties":{"adresse":"5809 Chemin de la Rivière Ascot Corner","cause_panne":0,"debut_panne":1798899255000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.760049,45.453168],"type":"Point"},"properties":{"adresse":"5817 Chemin de la Rivière Ascot Corner","cause_panne":0,"debut_panne":1798899255000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.75965,45.453392],"type":"Point"},"properties":{"adresse":"5829 Chemin de la Rivière Ascot Corner","cause_panne":0,"debut_panne":1798899255000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.75965,45.453392],"type":"Point"},"properties":{"adresse":"5829 Chemin de la Rivière Ascot Corner","cause_panne":0,"debut_panne":1798899255000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.758694,45.453258],"type":"Point"},"properties":{"adresse":"5854 Chemin de la Rivière Ascot Corner","cause_panne":0,"debut_panne":1798899255000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.758183,45.453561],"type":"Point"},"properties":{"adresse":"5866 Chemin de la Rivière Ascot Corner","cause_panne":0,"debut_panne":1798899255000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.757026,45.454194],"type":"Point"},"properties":{"adresse":"5884 Chemin de la Rivière Ascot Corner","cause_panne":0,"debut_panne":1798899255000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"},
+{"geometry":{"coordinates":[-71.756432,45.455142],"type":"Point"},"properties":{"adresse":"5915 Chemin de la Rivière Ascot Corner","cause_panne":0,"debut_panne":1798899255000,"retablissement_panne":null,"statut_panne":0},"type":"Feature"}
 ]}
