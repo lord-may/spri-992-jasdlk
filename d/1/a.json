@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-114.149017,53.467766],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":null,"IsPlanned":0,"MarkerCoordinate":{"Latitude":53.46776629780427,"Longitude":-114.14901669304703},"Number":"20741878","OutageStart":"2027-01-02T07:11:59","Reason":"Unknown","Schedule":[],"Status":"Under Investigation"},"type":"Feature"},
-{"geometry":{"coordinates":[-114.146681,53.466142],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":null,"IsPlanned":0,"MarkerCoordinate":{"Latitude":53.46614201189183,"Longitude":-114.14668069142981},"Number":"20741879","OutageStart":"2027-01-02T07:23:10","Reason":"Unknown","Schedule":[],"Status":"Under Investigation"},"type":"Feature"},
 {"geometry":{"coordinates":[-114.176359,53.45419],"type":"Point"},"properties":{"CustomersAffected":1,"EstimatedRestore":"2027-01-02T12:30:00","IsPlanned":0,"MarkerCoordinate":{"Latitude":53.45419027469775,"Longitude":-114.17635865683322},"Number":"20741881","OutageStart":"2027-01-02T09:31:18","Reason":"Motor Vehicle Collision","Schedule":[],"Status":"Restoration in Progress"},"type":"Feature"}
 ]}
